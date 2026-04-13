@@ -1,18 +1,16 @@
-# Getting Started with Create React App
+# About my project
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Interactive visualization tool that compares Naive Recursive vs Dynamic Programming implementations side-by-side. Watch exponential vs polynomial growth in real-time!
 
-## Available Scripts
+## Overview
+The **Dynamic Programming Optimizer** is an educational web application that demonstrates the power of Dynamic Programming by comparing it against naive recursive approaches. It provides real-time visualizations of recursion trees, DP tables, call logs, and fill orders, making abstract algorithmic concepts tangible and understandable.
 
-In the project directory, you can run:
 
-### `npm start`
+### Why this project?
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Understanding *why* Dynamic Programming works is often challenging for students. While textbooks explain the theory, they rarely show the **exponential explosion** of naive recursion or the **systematic efficiency** of DP. This tool bridges that gap by visualizing both approaches simultaneously.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+
 
 ### `npm test`
 
