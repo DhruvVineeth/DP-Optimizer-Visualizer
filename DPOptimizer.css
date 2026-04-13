@@ -1,0 +1,380 @@
+/* Add these to existing CSS */
+
+/* Panel Tabs */
+.panel-tabs {
+  display: flex;
+  gap: 4px;
+  padding: 0 15px;
+  margin-top: 10px;
+}
+
+.panel-tabs button {
+  background: #1a1a2e;
+  border: none;
+  color: #aaa;
+  padding: 8px 16px;
+  border-radius: 8px 8px 0 0;
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.2s;
+}
+
+.panel-tabs button.active {
+  background: #252535;
+  color: #4caf50;
+  border-bottom: 2px solid #4caf50;
+}
+
+.panel-tabs button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Tree Legend */
+.tree-legend {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: rgba(0,0,0,0.7);
+  padding: 5px 10px;
+  border-radius: 8px;
+  display: flex;
+  gap: 12px;
+  font-size: 10px;
+}
+
+.legend-root, .legend-internal, .legend-base {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  margin-right: 4px;
+}
+
+.legend-root { background: #FFD700; }
+.legend-internal { background: #ff5722; }
+.legend-base { background: #4a4a6a; }
+
+/* Tree Overflow Warning */
+.tree-overflow-warning {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  gap: 10px;
+  padding: 20px;
+  text-align: center;
+}
+
+.warning-icon {
+  font-size: 48px;
+}
+
+.warning-text {
+  color: #ff5722;
+  font-weight: bold;
+}
+
+.warning-suggestion {
+  color: #888;
+  font-size: 12px;
+}
+
+/* Call Log */
+.call-log-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.call-log-controls {
+  display: flex;
+  gap: 8px;
+  padding: 10px;
+  border-bottom: 1px solid #2a2a4a;
+}
+
+.call-log-controls button {
+  background: #1a1a2e;
+  border: none;
+  color: #aaa;
+  padding: 4px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.call-log-controls button.active {
+  background: #4caf50;
+  color: white;
+}
+
+.redundant-badge {
+  background: #ff5722;
+  color: white;
+  padding: 6px 12px;
+  font-size: 11px;
+  text-align: center;
+  margin: 8px;
+  border-radius: 4px;
+}
+
+.call-log-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px;
+  font-family: monospace;
+  font-size: 11px;
+}
+
+.call-log-entry {
+  padding: 2px 0;
+  font-family: monospace;
+}
+
+.call-log-entry.root { color: #FFD700; }
+.call-log-entry.internal { color: #ff5722; }
+.call-log-entry.base { color: #888; }
+
+.call-depth {
+  color: #555;
+}
+
+.call-label {
+  font-weight: 500;
+}
+
+.call-log-more {
+  color: #888;
+  font-style: italic;
+  padding: 8px;
+  text-align: center;
+}
+
+/* Fill Order */
+.fill-order-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.fill-order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #2a2a4a;
+  background: #1a1a2e;
+}
+
+.fill-order-header button {
+  background: #2a2a4a;
+  border: none;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.fill-order-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px;
+  font-family: monospace;
+  font-size: 11px;
+}
+
+.fill-order-entry {
+  padding: 4px 0;
+  border-bottom: 1px solid #1a1a2e;
+}
+
+.step-num {
+  color: #4caf50;
+  margin-right: 8px;
+}
+
+.fill-order-more {
+  color: #888;
+  font-style: italic;
+  padding: 8px;
+  text-align: center;
+}
+
+.fill-order-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #666;
+}
+
+/* Input Panel */
+.input-panel {
+  background: rgba(0,0,0,0.3);
+  margin: 0 20px 20px;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.input-panel-header {
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #2a2a4a;
+}
+
+.input-panel-header h3 {
+  margin: 0 0 4px 0;
+  font-size: 14px;
+}
+
+.input-panel-header p {
+  margin: 0;
+  font-size: 11px;
+  color: #888;
+}
+
+.input-section h4 {
+  margin: 0 0 12px 0;
+  font-size: 13px;
+  color: #4caf50;
+}
+
+.input-group {
+  margin-bottom: 12px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 11px;
+  color: #aaa;
+  margin-bottom: 4px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 8px 12px;
+  background: #1a1a2e;
+  border: 1px solid #2a2a4a;
+  border-radius: 6px;
+  color: white;
+  font-family: monospace;
+  font-size: 12px;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #4caf50;
+}
+
+.input-group small {
+  display: block;
+  font-size: 10px;
+  color: #666;
+  margin-top: 4px;
+}
+
+.error-message {
+  color: #ff5722;
+  font-size: 11px;
+  margin: 8px 0;
+  padding: 6px;
+  background: rgba(255,87,34,0.1);
+  border-radius: 4px;
+}
+
+.input-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.input-actions button {
+  padding: 8px 16px;
+  background: #2a2a4a;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.input-actions button:first-child {
+  background: #4caf50;
+}
+
+.input-actions button:hover {
+  opacity: 0.9;
+}
+
+/* Enhanced DP Table Headers */
+.dp-table th {
+  background: #1a1a2e;
+  padding: 8px;
+  font-weight: normal;
+  font-size: 11px;
+  color: #4caf50;
+  border: 1px solid #2a2a4a;
+  position: sticky;
+  top: 0;
+  background: #1a1a2e;
+}
+
+.dp-table .row-header {
+  background: #1a1a2e;
+  position: sticky;
+  left: 0;
+  font-weight: 500;
+}
+
+.dp-table .corner-cell {
+  background: #0f0f1a;
+}
+
+/* Performance Summary Additions */
+.reduction-card, .overlap-card {
+  text-align: center;
+  padding: 0 20px;
+  border-left: 1px solid #2a2a4a;
+  border-right: 1px solid #2a2a4a;
+}
+
+.reduction-label, .overlap-label {
+  display: block;
+  font-size: 10px;
+  color: #888;
+}
+
+.reduction-value, .overlap-value {
+  display: block;
+  font-size: 24px;
+  font-weight: bold;
+  color: #4caf50;
+  font-family: monospace;
+}
+
+.reduction-detail, .overlap-detail {
+  display: block;
+  font-size: 10px;
+  color: #4caf50;
+}
+
+/* Footer Algorithm Note */
+.algorithm-note {
+  text-align: center;
+  line-height: 1.5;
+}
+
+.algorithm-note strong {
+  color: #4caf50;
+}
+
+.algorithm-note small {
+  display: block;
+  margin-top: 8px;
+  color: #888;
+}
