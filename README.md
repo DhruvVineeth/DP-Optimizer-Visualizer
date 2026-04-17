@@ -44,9 +44,26 @@ Understanding *why* Dynamic Programming works is often challenging for students.
 | 0-1 Knapsack | O(2ⁿ) | O(n·W) | Resource allocation |
 | LCS | O(2ⁿ) | O(m·n) | DNA/string alignment |
 | Matrix Chain | O(Catalan(n)) | O(n³) | Optimized multiplication |
-| Fibonacci | O(2ⁿ) | O(n) | Number sequence |
 
----
-### `npm run build` fails to minify
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+##### 💻 Installation
+
+# Prerequisites
+
+- Node.js (v14 or higher)
+- npm or yarn
+
+## Setup Instructions
+
+```bash
+# Clone the repository
+git clone https://github.com/yourusername/dp-optimizer.git
+
+# Navigate to project directory
+cd dp-optimizer
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm start
